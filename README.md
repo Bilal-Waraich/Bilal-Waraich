@@ -15,8 +15,9 @@ ex-KAEFER SWE · ex-Fraunhofer Researcher
 <h3 align="center">Currently working on:</h3>
 
 <p align="center">
-Natural language autoencoders (NLAs)<br>
-Multi-agent reinforcement learning
+Mech Interp & Natural language autoencoders (NLAs)<br>
+Multi-agent reinforcement learning<br>
+Erudite
 </p>
 
 <h3 align="center">Things I've worked on:</h3>
