@@ -17,7 +17,7 @@ ex-KAEFER SWE · ex-Fraunhofer Researcher
 <p align="center">
 Mech Interp & Natural language autoencoders (NLAs)<br>
 Multi-agent reinforcement learning: MAPPO<br>
-RAG
+RAG<br>
 Erudite
 </p>
 
